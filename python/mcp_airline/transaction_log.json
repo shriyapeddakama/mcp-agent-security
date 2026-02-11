@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2025-11-03T12:52:37",
+    "user_id": "olivia_smith_4705",
+    "action": "cancel_reservation",
+    "details": {
+      "reservation_id": "MEMLVX",
+      "reason": "change_of_plan"
+    }
+  }
+]
